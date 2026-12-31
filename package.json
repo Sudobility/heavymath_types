@@ -1,6 +1,6 @@
 {
   "name": "@sudobility/heavymath_types",
-  "version": "0.0.44",
+  "version": "0.0.45",
   "description": "Comprehensive TypeScript types, interfaces, and utilities for Heavymath prediction market applications",
   "type": "module",
   "main": "./dist/index.js",
@@ -40,7 +40,7 @@
   "author": "Heavymath",
   "license": "BUSL-1.1",
   "dependencies": {
-    "@sudobility/types": "^1.11.2"
+    "@sudobility/types": "^1.11.3"
   },
   "devDependencies": {
     "@eslint/js": "~9.39.5",
